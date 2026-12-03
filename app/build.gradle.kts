@@ -5,7 +5,7 @@ plugins {
 android {
     namespace = "com.huugiang.nguyendohuugiang_2415053122312"
     compileSdk {
-        version = release(36) {
+        version = release(35) {
             minorApiLevel = 1
         }
     }
@@ -13,7 +13,7 @@ android {
     defaultConfig {
         applicationId = "com.huugiang.nguyendohuugiang_2415053122312"
         minSdk = 24
-        targetSdk = 36
+        targetSdk = 35
         versionCode = 1
         versionName = "1.0"
 
@@ -21,11 +21,7 @@ android {
     }
 
     buildTypes {
-        release {
-            optimization {
-                enable = false
-            }
-        }
+        isMinifyEnabled = false
     }
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_11
@@ -34,6 +30,7 @@ android {
 }
 
 dependencies {
+    implementation("androidx.recyclerview:recyclerview:1.3.2")
     implementation(libs.androidx.activity.ktx)
     implementation(libs.androidx.appcompat)
     implementation(libs.androidx.constraintlayout)

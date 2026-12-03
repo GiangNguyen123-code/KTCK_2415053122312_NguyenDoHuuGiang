@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="6dp"
+    android:background="#F9F9F9"
+    android:orientation="vertical"
+    android:padding="10dp"
+    >
+    <TextView
+        android:id="@+id/tvMaVaTen"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="VT1 - Day cam (DC)"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        />
+    <TextView
+        android:id="@+id/tvTonVaNhom"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:text="Ton dau: 5 | Nhom: Ton Vua"
+        android:textSize="14sp"
+        />
+
+</LinearLayout>
